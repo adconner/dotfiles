@@ -58,7 +58,7 @@ name = "0"
 output = "DP-1"
 
 [layout]
-mode = "scrolling"
+mode = "dwindle"
 gap = 8
 extent_presets = [0.33333, 0.5, 0.66667]
 
@@ -124,7 +124,7 @@ default_floating = true
 "Mod+Space" ={ action = "window-toggle-maximize-to-edges", repeat = false }
 "Mod+Shift+Space" = { action = "window-toggle-fullscreen", repeat = false }
 "Mod+B" = { action = "workspace-set-layout toggle", repeat = false }
-"Mod+Shift+B" = { action = "workspace-set-layout scrolling", repeat = false }
+"Mod+Shift+B" = { action = "workspace-set-layout dwindle", repeat = false }
 "Mod+R" = "window-cycle-primary-extent"
 "Mod+Shift+R" = "window-cycle-primary-extent-back"
 "Mod+minus" = "window-modify-primary-extent -0.1"
