@@ -178,3 +178,15 @@ default_floating = true
 # "Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
 # "Mod+Tab" = "scratchpad-focus-next"
 
+[keybinds."Mod+semicolon"]
+repeat = false
+action = '''
+spawn (
+    key=input.touchpad.enabled
+    case "$(umbriel config get "$key")" in
+        true) umbriel config set "$key" false ;;
+        false) umbriel config set "$key" true ;;
+        *) exit 1 ;;
+    esac
+)
+'''
