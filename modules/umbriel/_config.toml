@@ -15,6 +15,12 @@ disable_while_typing = true
 [output.DP-1]
 workspaces = "dynamic"
 scale = 1.5
+position = [0, 0]
+
+[output."Acer Technologies XV272U F3 1618006F75W01"]
+scale = 1.0
+position = [-2560, 0]
+mode = "2560x1440@144"
 
 # Keep the numbered workspaces even when empty, with dynamic workspaces after 0.
 [[workspace]]
