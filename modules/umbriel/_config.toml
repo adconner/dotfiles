@@ -106,10 +106,14 @@ default_floating = true
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 
 # Focus and movement
-"Mod+H" = "window-focus-left"
+"Mod+G" = "output-focus-left"
+"Mod+C" = "output-focus-right"
+"Mod+Shift+G" = "window-move-to-output-left"
+"Mod+Shift+C" = "window-move-to-output-right"
+"Mod+H" = "window-focus-or-output-left"
 "Mod+J" = "window-focus-or-workspace-down"
 "Mod+K" = "window-focus-or-workspace-up"
-"Mod+L" = "window-focus-right"
+"Mod+L" = "window-focus-or-output-right"
 "Mod+Shift+H" = "window-move-left"
 "Mod+Shift+J" = "window-move-or-workspace-down"
 "Mod+Shift+K" = "window-move-or-workspace-up"
