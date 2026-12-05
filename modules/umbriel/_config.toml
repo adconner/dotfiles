@@ -83,6 +83,7 @@ default_floating = true
 # Applications and session
 "Mod+Return" = { action = "spawn ghostty", repeat = false }
 "Mod+Shift+Return" = { action = "spawn ghostty", repeat = false }
+"Mod+T" = { action = "spawn ghostty -e yazi", repeat = false }
 "Mod+F" = { action = "spawn firefox", repeat = false }
 "Mod+P" = "spawn noctalia msg panel-toggle launcher"
 "Mod+D" = { action = "window-close", repeat = false }
@@ -118,7 +119,7 @@ default_floating = true
 "Alt+Shift+Tab" = "window-focus-previous"
 
 # Window state and layout
-"Mod+T" = { action = "window-toggle-floating", repeat = false }
+"Mod+S" = { action = "window-toggle-floating", repeat = false }
 "Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
 # "Mod+P" = { action = "window-toggle-pinned", repeat = false }
 "Mod+Space" ={ action = "window-toggle-maximize-to-edges", repeat = false }
